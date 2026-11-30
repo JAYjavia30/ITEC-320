@@ -28,8 +28,9 @@ for(let i=0; i<SQUARE_COUNT; i++){
         square.src="orochimaru.jpg";
     });
 
-
-
+     square.addEventListener("mouseout", ()=>{
+        square.src="laughing_man.jpg";
+    });
 
     box.appendChild(square);
 }
