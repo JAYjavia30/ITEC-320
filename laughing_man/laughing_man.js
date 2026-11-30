@@ -31,9 +31,13 @@ Array.from(box.children).forEach(
         setInterval(()=>{
             if(x<=0 || x  >=450){
                 dx*=-1;
+                element.style.borderColor=getRandomColor();
+                element.style.backgroundColor=getRandomColor();
             }
             if(y<=0 || y  >=350){
                 dy*=-1;
+                element.style.borderColor=getRandomColor();
+                element.style.backgroundColor=getRandomColor();
             }
             x = x + dx;
             y = y + dy;
