@@ -43,3 +43,14 @@ Array.from(box.children).forEach(
         },TIMER_SPEED);
     }
 );
+
+function getRandomColor(){
+    let possibleLetters = "0123456789ABCDEF";
+    let color="#";
+    for(let i = 0;i <6;i++){
+        let position = parseInt(Math.random()*
+        possibleLetters.length)
+        color+=possibleLetters.charAt(position);
+    }
+    return color;
+}
