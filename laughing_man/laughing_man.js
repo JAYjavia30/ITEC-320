@@ -11,6 +11,10 @@ firstSquare.addEventListener("click", ()=>{
     alert("OMG YOU CLCIKED ME");
 });
 
+firstSquare.addEventListener("mouseover", ()=>{
+    firstSquare.style.backgroundColor=getRandomColor();
+});
+
 // All other Squares
 for(let i=0; i<SQUARE_COUNT; i++){
     let square= document.createElement("img");
