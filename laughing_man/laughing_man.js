@@ -1,5 +1,5 @@
 const SQUARE_COUNT=3;
-const TIMER_SPEED=10;
+const TIMER_SPEED=15;
 const SPEED=2;
 
 const firstSquare= document.querySelector("#square");
