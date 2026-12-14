@@ -6,6 +6,25 @@
     <body>
 
     <h1> Video info </h1>
+    <form>
+    <div>
+        <label for="">
+            Select a video
+        </label>
+        <input type="file" accept="video/*">
+    </div>
+
+    <button type="submit">Get Info!</button>
+    </form>
     </body>
 </html>
+
+<script>
+    document.querySelector('form').addEventListener('submit',
+        (event) =>{
+            event.preventDefault();       
+            debugger;
+        }
+    );
+</script>
 
