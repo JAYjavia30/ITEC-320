@@ -6,28 +6,17 @@
     <body>
 
     <h1> Video info </h1>
-    <form>
-    <div>
-        <label for="">
-            Select a video
-        </label>
-        <input type="file" accept="video/*">
-    </div>
-
-    <button type="submit">Get Info!</button>
-    </form>
+   <button id="selectFile"> Select a video file</button>
+   <h2 id ="results"></h2>
     </body>
 </html>
 
 <script>
     const electron = require('electron');
     const {ipcRender} = electron;
-
-    document.querySelector('form').addEventListener('submit',
-        (event) =>{
-        event.preventDefault();       
-        const {path} = document.querySelector('input').files[0];
-        ipcRender.send('video:submit', path)
+    const remote = require('@electron/remote');
+    const {dialog} = remote;
+    document.getElementById("selectFile").addEventListener("click", async ()=> {
         }
     );
 </script>
