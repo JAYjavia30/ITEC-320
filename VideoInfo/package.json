@@ -7,9 +7,10 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "electron" : "electron ."
+    "electron": "electron ."
   },
   "dependencies": {
-    "electron": "^45.7.0"
+    "electron": "^45.7.0",
+    "fluent": "^0.12.0"
   }
 }
